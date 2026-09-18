@@ -1,0 +1,13 @@
+.DS_Store
+
+# Fish runtime state that should never be published
+fish/fish_history
+fish/.fish_history
+fish/fishd.*
+
+# Anything explicitly kept out of the public snapshot
+*.local
+*.private
+*_secret*
+.env
+.env.*
