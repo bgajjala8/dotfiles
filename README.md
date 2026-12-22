@@ -62,7 +62,7 @@ diffs with delta.
   `/todo undo 3`, `/todo remove 3`, `/todo close`.
 - `mods/spell-fix`: fixes spelling in a prompt before it sends. `/spell on|off`.
 
-Load a mod with `claude --plugin-dir claude/mods/todo-panel`.
+`settings.json` loads both mods in every session through `env.CLAUDE_CODE_PLUGIN_DIRS`, which points at `~/code/dotfiles/claude/mods/`, so clone this repo to `~/code/dotfiles`.
 
 ## Setting up a new machine
 
