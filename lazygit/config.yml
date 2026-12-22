@@ -1,0 +1,5 @@
+git:
+  diffRenderers:
+    - name: delta
+      type: stdinFilter
+      command: delta --light --paging=never --line-numbers

@@ -1,0 +1,24 @@
+# PaperColor Light (NLKNguyen), adapted for terminal use:
+# same background, text and accents; 0/7/8/15 put back in their black/white roles
+background = #eeeeee
+foreground = #444444
+cursor-color = #005f87
+cursor-text = #eeeeee
+selection-background = #d7d7ff
+selection-foreground = #444444
+palette = 0=#444444
+palette = 1=#af0000
+palette = 2=#008700
+palette = 3=#af5f00
+palette = 4=#005f87
+palette = 5=#8700af
+palette = 6=#0087af
+palette = 7=#bcbcbc
+palette = 8=#878787
+palette = 9=#d70000
+palette = 10=#5f8700
+palette = 11=#d75f00
+palette = 12=#005faf
+palette = 13=#d70087
+palette = 14=#00afaf
+palette = 15=#e4e4e4

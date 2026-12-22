@@ -1,0 +1,1 @@
+{ "name": "todo-panel", "version": "0.1.0", "description": "Live ~/todo.md checklist in a pane, with /todo add and /todo done", "types": "./types/index.d.ts" }
